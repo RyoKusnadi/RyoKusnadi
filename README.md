@@ -15,7 +15,7 @@
 <td valign="top" width="60%">
 
 - 🔭 **Backend Engineer** building AI-powered developer tools
-- 🌱 Open source contributor with **<!-- OSS-MERGED-COUNT -->89<!-- /OSS-MERGED-COUNT --> merged PRs** in the last year; contributor to [dagu](https://github.com/dagucloud/dagu), [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server), [lakeFS](https://github.com/treeverse/lakeFS) and the [MCP Go SDK](https://github.com/modelcontextprotocol/go-sdk)
+- 🌱 Open source contributor with **<!-- OSS-MERGED-COUNT -->91<!-- /OSS-MERGED-COUNT --> merged PRs** in the last year; contributor to [dagu](https://github.com/dagucloud/dagu), [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server), [lakeFS](https://github.com/treeverse/lakeFS) and the [MCP Go SDK](https://github.com/modelcontextprotocol/go-sdk)
 - ✍️ Writing about Go, AI agents and MCP on [Level Up Coding](https://levelup.gitconnected.com) and [Medium](https://medium.com/@ryo.kusnadi)
 - 💬 Ask me about **Go, Python, MCP & AI agents**
 - 📫 Reach me at **[ryokusnadi@gmail.com](mailto:ryokusnadi@gmail.com)**
@@ -87,131 +87,132 @@ Pin a mail server certificate by SHA-256 with tls_cert_sha256<br>
 
 <!-- OSS-CONTRIBUTIONS:START -->
 <details>
-<summary><b>Merged PRs (Last 1 Year)</b> (89)</summary>
+<summary><b>Merged PRs (Last 1 Year)</b> (91)</summary>
 
 | No | Project | My Merged PR | Description | Last Update |
 |---|---|---|---|---|
-| 1 | [bindery](https://github.com/vavallee/bindery) | [#4266](https://github.com/vavallee/bindery/pull/4266) | fix(abs): skip the provider lookup for authors and books already linked to it, keeping their provider fields (#4264) | 2026-12-05 |
-| 2 | [goclaw](https://github.com/nextlevelbuilder/goclaw) | [#1691](https://github.com/nextlevelbuilder/goclaw/pull/1691) | fix(providers): omit reasoning_effort for gpt-5.6-sol when tools are present (#1685) | 2026-12-05 |
-| 3 | [flyctl](https://github.com/superfly/flyctl) | [#5744](https://github.com/superfly/flyctl/pull/5744) | Test that fly ping handles the last reply and stops on Ctrl-C while waiting for it | 2026-12-04 |
-| 4 | [bindery](https://github.com/vavallee/bindery) | [#4282](https://github.com/vavallee/bindery/pull/4282) | test(abs): fix flaky TestImporter_TimeoutAfterLinkKeepsLinkedRow by raising its item timeout to 2s | 2026-12-04 |
-| 5 | [bindery](https://github.com/vavallee/bindery) | [#4265](https://github.com/vavallee/bindery/pull/4265) | fix(scheduler): skip formats with a download in flight on Automatic search and Monitor (#4257) | 2026-12-04 |
-| 6 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1163](https://github.com/Starosdev/scrutiny/pull/1163) | test(performance): compare resolved temp paths in resolve target tests | 2026-12-04 |
-| 7 | [comin](https://github.com/nlewo/comin) | [#250](https://github.com/nlewo/comin/pull/250) | store: mark running deployments as failed when loading the state | 2026-12-03 |
-| 8 | [dagu](https://github.com/dagucloud/dagu) | [#4383](https://github.com/dagucloud/dagu/pull/4383) | Give a failed repeat check's output to the next harness attempt | 2026-12-03 |
-| 9 | [bindery](https://github.com/vavallee/bindery) | [#4229](https://github.com/vavallee/bindery/pull/4229) | fix(importer): create library files with 0666 so a parent default ACL keeps its mask (#4213) | 2026-12-02 |
-| 10 | [flyctl](https://github.com/superfly/flyctl) | [#5632](https://github.com/superfly/flyctl/pull/5632) | Reject an empty remote host in fly proxy and report an unknown org first | 2026-12-01 |
-| 11 | [governance](https://github.com/free5gc/governance) | [#23](https://github.com/free5gc/governance/pull/23) | Add Ryo Kusnadi to CONTRIBUTORS.md | 2026-11-30 |
-| 12 | [b4](https://github.com/DanielLavrushin/b4) | [#727](https://github.com/DanielLavrushin/b4/pull/727) | fix(detector): name the provider of the most specific prefix in a Cymru answer | 2026-11-30 |
-| 13 | [comin](https://github.com/nlewo/comin) | [#247](https://github.com/nlewo/comin/pull/247) | desktop: notify when a reboot is pending at connection | 2026-11-30 |
-| 14 | [tngf](https://github.com/free5gc/tngf) | [#50](https://github.com/free5gc/tngf/pull/50) | fix: delete RADIUS session from the pool when a UE is removed | 2026-11-30 |
-| 15 | [dagu](https://github.com/dagucloud/dagu) | [#4336](https://github.com/dagucloud/dagu/pull/4336) | Add a JUnit XML report to dagu test | 2026-11-28 |
-| 16 | [opennhp](https://github.com/OpenNHP/opennhp) | [#1906](https://github.com/OpenNHP/opennhp/pull/1906) | fix(ac): refuse to start when the initial etcd config has no valid server peers | 2026-11-28 |
-| 17 | [b4](https://github.com/DanielLavrushin/b4) | [#714](https://github.com/DanielLavrushin/b4/pull/714) | docs(sets): MCP, Discovery, AI topic and log texts say the most specific match wins | 2026-11-28 |
-| 18 | [sablier](https://github.com/sablierapp/sablier) | [#1336](https://github.com/sablierapp/sablier/pull/1336) | fix(sablier): keep reading group events while a reconciliation runs | 2026-11-28 |
-| 19 | [sablier](https://github.com/sablierapp/sablier) | [#1310](https://github.com/sablierapp/sablier/pull/1310) | fix(nomad): scale the task groups of one job one at a time | 2026-11-28 |
-| 20 | [go2rtc](https://github.com/AlexxIT/go2rtc) | [#2672](https://github.com/AlexxIT/go2rtc/pull/2672) | xiaomi/legacy: fix Aqara G2 H264 probe panic and camera without audio | 2026-11-27 |
-| 21 | [erigon](https://github.com/erigontech/erigon) | [#26645](https://github.com/erigontech/erigon/pull/26645) | rpc/jsonrpc: let eth_simulateV1 calls with gasPrice run after London | 2026-11-23 |
-| 22 | [dagu](https://github.com/dagucloud/dagu) | [#4001](https://github.com/dagucloud/dagu/pull/4001) | Log failed wait.http polls to step stderr | 2026-11-22 |
-| 23 | [comin](https://github.com/nlewo/comin) | [#233](https://github.com/nlewo/comin/pull/233) | desktop: set the notification application name from --title | 2026-11-21 |
-| 24 | [dagu](https://github.com/dagucloud/dagu) | [#3970](https://github.com/dagucloud/dagu/pull/3970) | Use Status.IsTerminal for every terminal run check | 2026-11-19 |
-| 25 | [tsidp](https://github.com/tailscale/tsidp) | [#212](https://github.com/tailscale/tsidp/pull/212) | tsidp-server: add -login-server for custom control servers | 2026-11-18 |
-| 26 | [WeKnora](https://github.com/Tencent/WeKnora) | [#5377](https://github.com/Tencent/WeKnora/pull/5377) | fix(knowledge): check parser engine before reparse deletes existing content | 2026-11-16 |
-| 27 | [dagu](https://github.com/dagucloud/dagu) | [#3795](https://github.com/dagucloud/dagu/pull/3795) | Fail a retried step that reads an output stored masked | 2026-11-15 |
-| 28 | [erigon](https://github.com/erigontech/erigon) | [#26225](https://github.com/erigontech/erigon/pull/26225) | tracers: show why a JS tracer was rejected instead of a bare "tracer not found" | 2026-11-14 |
-| 29 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1650](https://github.com/containers/kubernetes-mcp-server/pull/1650) | feat(config): enable target compatibility tool filters by default | 2026-11-13 |
-| 30 | [erigon](https://github.com/erigontech/erigon) | [#26066](https://github.com/erigontech/erigon/pull/26066) | tracers/js: return an error for a null or throwing JS tracer instead of panicking | 2026-11-12 |
-| 31 | [dagu](https://github.com/dagucloud/dagu) | [#3676](https://github.com/dagucloud/dagu/pull/3676) | Return run outputs in MCP run reads and wait results | 2026-11-12 |
-| 32 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | [#2105](https://github.com/0xJacky/nginx-ui/pull/2105) | fix(backup): allow saving auto backup tasks that keep a name from before v2.4.3 | 2026-11-11 |
-| 33 | [steampipe](https://github.com/turbot/steampipe) | [#5092](https://github.com/turbot/steampipe/pull/5092) | Fix plugin manager panic when connection config changes while a plugin is starting | 2026-11-11 |
-| 34 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10605](https://github.com/treeverse/lakeFS/pull/10605) | Fix lakectl fs rm -r deleting siblings that share the path prefix | 2026-11-10 |
-| 35 | [erigon](https://github.com/erigontech/erigon) | [#25937](https://github.com/erigontech/erigon/pull/25937) | docs/site: debug_getModifiedAccountsBy* return null for an empty range | 2026-11-09 |
-| 36 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10590](https://github.com/treeverse/lakeFS/pull/10590) | Fix prepare GC commits crash when fetching a parent commit fails | 2026-11-08 |
-| 37 | [dockerfmt](https://github.com/reteps/dockerfmt) | [#75](https://github.com/reteps/dockerfmt/pull/75) | fix(format): escape quotes and backslashes when converting MAINTAINER to LABEL | 2026-11-07 |
-| 38 | [dockerfmt](https://github.com/reteps/dockerfmt) | [#74](https://github.com/reteps/dockerfmt/pull/74) | fix(env): quote legacy ENV values that contain spaces | 2026-11-07 |
-| 39 | [cc-connect](https://github.com/chenhg5/cc-connect) | [#2192](https://github.com/chenhg5/cc-connect/pull/2192) | fix(claudecode): read session transcript lines over 256KB in /list and /history | 2026-11-07 |
-| 40 | [adk-go](https://github.com/google/adk-go) | [#2115](https://github.com/google/adk-go/pull/2115) | fix(mcptoolset): let a CommandTransport reconnect | 2026-11-07 |
-| 41 | [crowdsec-bouncer-traefik-plugin](https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin) | [#422](https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/pull/422) | 🐛 return 429 instead of 403 for AppSec RateLimit() blocks | 2026-11-06 |
-| 42 | [sipexer](https://github.com/miconda/sipexer) | [#64](https://github.com/miconda/sipexer/pull/64) | sipexer.go: follow RFC 3261 retransmission timers over udp | 2026-11-06 |
-| 43 | [vacuum](https://github.com/daveshanley/vacuum) | [#1040](https://github.com/daveshanley/vacuum/pull/1040) | fix: let a severity shorthand enable a rule turned off by extends | 2026-11-06 |
-| 44 | [aws-sso-cli](https://github.com/synfinatic/aws-sso-cli) | [#1513](https://github.com/synfinatic/aws-sso-cli/pull/1513) | Fix device_code login getting no refresh token (sessions end after 8 hours) | 2026-11-06 |
-| 45 | [oxynote](https://github.com/oxynote/oxynote) | [#306](https://github.com/oxynote/oxynote/pull/306) | fix(core): forward the client address and keep 429 from get-session distinct from 401 | 2026-11-06 |
-| 46 | [oxynote](https://github.com/oxynote/oxynote) | [#303](https://github.com/oxynote/oxynote/pull/303) | fix(core): validate document name and icon on create and in MCP tools | 2026-11-06 |
-| 47 | [bindery](https://github.com/vavallee/bindery) | [#3605](https://github.com/vavallee/bindery/pull/3605) | fix(api): look up authors with the library list scope in Add Book and Add Author | 2026-11-06 |
-| 48 | [goclaw](https://github.com/nextlevelbuilder/goclaw) | [#1650](https://github.com/nextlevelbuilder/goclaw/pull/1650) | fix(tools): pass agent context window and max_tokens to media tools via the claude_cli bridge and /v1/tools/invoke (#1649) | 2026-11-06 |
-| 49 | [bindery](https://github.com/vavallee/bindery) | [#3604](https://github.com/vavallee/bindery/pull/3604) | fix(scheduler): refresh nightly recommendations for every account (#3566) | 2026-11-06 |
-| 50 | [semantix](https://github.com/Gnosil/semantix) | [#555](https://github.com/Gnosil/semantix/pull/555) | fix(usage): stop charging L3 reuse cache-hit tokens as paid cost (Issue #548) | 2026-11-05 |
-| 51 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1104](https://github.com/Starosdev/scrutiny/pull/1104) | refactor(reports): use AttributeEvaluatedValue for ATA alert values | 2026-11-05 |
-| 52 | [comin](https://github.com/nlewo/comin) | [#225](https://github.com/nlewo/comin/pull/225) | repository: fix the testing branch error message | 2026-11-05 |
-| 53 | [kine](https://github.com/k3s-io/kine) | [#822](https://github.com/k3s-io/kine/pull/822) | Fix watch forwarder goroutine leak when consumer stops reading | 2026-11-05 |
-| 54 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10592](https://github.com/treeverse/lakeFS/pull/10592) | Fix cherry-pick changing the source commit's metadata | 2026-11-05 |
-| 55 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1611](https://github.com/containers/kubernetes-mcp-server/pull/1611) | docs(config): explain which values belong in Secrets, not ConfigMaps | 2026-11-05 |
-| 56 | [cozy-stack](https://github.com/linagora/cozy-stack) | [#5172](https://github.com/linagora/cozy-stack/pull/5172) | fix(csp): Match the directive name only at the start of a directive in AppendCSPRule | 2026-11-04 |
-| 57 | [replication-manager](https://github.com/signal18/replication-manager) | [#2311](https://github.com/signal18/replication-manager/pull/2311) | fix(crypto): Decrypt returns an error for a hash_ value that is not a ciphertext (#2308) | 2026-11-04 |
-| 58 | [opencloud](https://github.com/opencloud-eu/opencloud) | [#3894](https://github.com/opencloud-eu/opencloud/pull/3894) | fix(proxy): answer 403 instead of 500 when the role claim is missing | 2026-11-04 |
-| 59 | [devlake](https://github.com/apache/devlake) | [#9324](https://github.com/apache/devlake/pull/9324) | fix(jira): send startAt and maxResults when collecting worklogs | 2026-11-04 |
-| 60 | [replication-manager](https://github.com/signal18/replication-manager) | [#2302](https://github.com/signal18/replication-manager/pull/2302) | fix(cluster): CheckPrivileges looks up the replication user for ERR00007 (#2245) | 2026-11-04 |
-| 61 | [dagu](https://github.com/dagucloud/dagu) | [#3503](https://github.com/dagucloud/dagu/pull/3503) | Pin a mail server certificate by SHA-256 with tls_cert_sha256 | 2026-11-04 |
-| 62 | [replication-manager](https://github.com/signal18/replication-manager) | [#2301](https://github.com/signal18/replication-manager/pull/2301) | Logical reseed, mydumper and flashback dumps stay local when listed in scheduler-jobs-exec-remote (#2116) | 2026-11-04 |
-| 63 | [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | [#2160](https://github.com/kubernetes-sigs/agent-sandbox/pull/2160) | examples: remove the default HF token from the JupyterLab example | 2026-11-04 |
-| 64 | [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | [#2719](https://github.com/trpc-group/trpc-agent-go/pull/2719) | examples/skill: pin openai-whisper in the whisper skill install command | 2026-11-04 |
-| 65 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1086](https://github.com/Starosdev/scrutiny/pull/1086) | fix(notify): compare evaluated value for repeat-only-on-change notifications | 2026-11-04 |
-| 66 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1085](https://github.com/Starosdev/scrutiny/pull/1085) | fix(reports): show attribute name, value and threshold in alert lines | 2026-11-04 |
-| 67 | [sablier](https://github.com/sablierapp/sablier) | [#1277](https://github.com/sablierapp/sablier/pull/1277) | fix(api): stop listing registered groups in the group-not-found response | 2026-11-04 |
-| 68 | [ongrid](https://github.com/ongridio/ongrid) | [#574](https://github.com/ongridio/ongrid/pull/574) | fix(setting): keep whitespace in Loki/Tempo basic-auth passwords end to end | 2026-11-04 |
-| 69 | [oxynote](https://github.com/oxynote/oxynote) | [#288](https://github.com/oxynote/oxynote/pull/288) | fix(core): answer 401 when a Slack request signature is missing, wrong or expired | 2026-11-03 |
-| 70 | [oxynote](https://github.com/oxynote/oxynote) | [#287](https://github.com/oxynote/oxynote/pull/287) | fix(core): trim variable and group names and limit their length | 2026-11-03 |
-| 71 | [cozy-stack](https://github.com/linagora/cozy-stack) | [#5152](https://github.com/linagora/cozy-stack/pull/5152) | fix(note): return an error for table markers outside a table | 2026-11-03 |
-| 72 | [ongrid](https://github.com/ongridio/ongrid) | [#573](https://github.com/ongridio/ongrid/pull/573) | fix(aiops): cut query_knowledge previews on a rune boundary | 2026-11-03 |
-| 73 | [cozy-stack](https://github.com/linagora/cozy-stack) | [#5143](https://github.com/linagora/cozy-stack/pull/5143) | fix(jsonapi): Reject non-positive page[limit] | 2026-11-02 |
-| 74 | [dagu](https://github.com/dagucloud/dagu) | [#3480](https://github.com/dagucloud/dagu/pull/3480) | fix(browser): tell unlabeled table inputs apart by column header | 2026-11-02 |
-| 75 | [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) | [#2272](https://github.com/flipped-aurora/gin-vue-admin/pull/2272) | fix(web): 通过 packageManager 固定 pnpm 版本，修复 Docker 构建失败 | 2026-10-28 |
-| 76 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1511](https://github.com/containers/kubernetes-mcp-server/pull/1511) | test: move unique tool and prompt tests to pkg/mcp | 2026-10-26 |
-| 77 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1502](https://github.com/containers/kubernetes-mcp-server/pull/1502) | Added a metric that tracks in-flight MCP requests | 2026-10-26 |
-| 78 | [stackql](https://github.com/stackql/stackql) | [#870](https://github.com/stackql/stackql/pull/870) | intrinsic: keep iac state directories under an operator root | 2026-10-24 |
-| 79 | [ongrid](https://github.com/ongridio/ongrid) | [#536](https://github.com/ongridio/ongrid/pull/536) | fix(frontierbound): fail closed when an edge has no transport binding | 2026-10-22 |
-| 80 | [dagu](https://github.com/dagucloud/dagu) | [#3255](https://github.com/dagucloud/dagu/pull/3255) | Allow while and until repeat without a condition | 2026-10-21 |
-| 81 | [zeroid](https://github.com/highflame-ai/zeroid) | [#450](https://github.com/highflame-ai/zeroid/pull/450) | fix: scope OAuth client admin routes to the caller's tenant | 2026-10-21 |
-| 82 | [dagu](https://github.com/dagucloud/dagu) | [#3230](https://github.com/dagucloud/dagu/pull/3230) | fix: keep npm and npx shims working for symlinked tool binaries | 2026-10-18 |
-| 83 | [ongrid](https://github.com/ongridio/ongrid) | [#525](https://github.com/ongridio/ongrid/pull/525) | fix(aiops): stop hardcoding a 15s tool timeout | 2026-10-17 |
-| 84 | [ongrid](https://github.com/ongridio/ongrid) | [#524](https://github.com/ongridio/ongrid/pull/524) | fix(aiops): make a zero tool timeout mean no deadline | 2026-10-17 |
-| 85 | [dagu](https://github.com/dagucloud/dagu) | [#3219](https://github.com/dagucloud/dagu/pull/3219) | Draw Activity runs as duration bars | 2026-10-17 |
-| 86 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | [#2025](https://github.com/0xJacky/nginx-ui/pull/2025) | fix(site): keep extra locations when staging a pending TLS server | 2026-10-17 |
-| 87 | [dagu](https://github.com/dagucloud/dagu) | [#3185](https://github.com/dagucloud/dagu/pull/3185) | Fixed the dirlock so only one contender can take over a stale lock | 2026-10-16 |
-| 88 | [orloj](https://github.com/OrlojHQ/orloj) | [#179](https://github.com/OrlojHQ/orloj/pull/179) | Added a built-in durable Postgres audit sink | 2026-10-16 |
-| 89 | [stackql](https://github.com/stackql/stackql) | [#847](https://github.com/stackql/stackql/pull/847) | Added unit tests for the `sqlrewrite` package | 2026-10-15 |
+| 1 | [dagu](https://github.com/dagucloud/dagu) | [#4622](https://github.com/dagucloud/dagu/pull/4622) | Leave the status file alone when a status swap writes nothing | 2026-12-05 |
+| 2 | [bindery](https://github.com/vavallee/bindery) | [#4266](https://github.com/vavallee/bindery/pull/4266) | fix(abs): skip the provider lookup for authors and books already linked to it, keeping their provider fields (#4264) | 2026-12-05 |
+| 3 | [dagu](https://github.com/dagucloud/dagu) | [#4579](https://github.com/dagucloud/dagu/pull/4579) | Let fileutil retry the proc heartbeat write on Windows | 2026-12-05 |
+| 4 | [goclaw](https://github.com/nextlevelbuilder/goclaw) | [#1691](https://github.com/nextlevelbuilder/goclaw/pull/1691) | fix(providers): omit reasoning_effort for gpt-5.6-sol when tools are present (#1685) | 2026-12-05 |
+| 5 | [flyctl](https://github.com/superfly/flyctl) | [#5744](https://github.com/superfly/flyctl/pull/5744) | Test that fly ping handles the last reply and stops on Ctrl-C while waiting for it | 2026-12-04 |
+| 6 | [bindery](https://github.com/vavallee/bindery) | [#4282](https://github.com/vavallee/bindery/pull/4282) | test(abs): fix flaky TestImporter_TimeoutAfterLinkKeepsLinkedRow by raising its item timeout to 2s | 2026-12-04 |
+| 7 | [bindery](https://github.com/vavallee/bindery) | [#4265](https://github.com/vavallee/bindery/pull/4265) | fix(scheduler): skip formats with a download in flight on Automatic search and Monitor (#4257) | 2026-12-04 |
+| 8 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1163](https://github.com/Starosdev/scrutiny/pull/1163) | test(performance): compare resolved temp paths in resolve target tests | 2026-12-04 |
+| 9 | [comin](https://github.com/nlewo/comin) | [#250](https://github.com/nlewo/comin/pull/250) | store: mark running deployments as failed when loading the state | 2026-12-03 |
+| 10 | [dagu](https://github.com/dagucloud/dagu) | [#4383](https://github.com/dagucloud/dagu/pull/4383) | Give a failed repeat check's output to the next harness attempt | 2026-12-03 |
+| 11 | [bindery](https://github.com/vavallee/bindery) | [#4229](https://github.com/vavallee/bindery/pull/4229) | fix(importer): create library files with 0666 so a parent default ACL keeps its mask (#4213) | 2026-12-02 |
+| 12 | [flyctl](https://github.com/superfly/flyctl) | [#5632](https://github.com/superfly/flyctl/pull/5632) | Reject an empty remote host in fly proxy and report an unknown org first | 2026-12-01 |
+| 13 | [governance](https://github.com/free5gc/governance) | [#23](https://github.com/free5gc/governance/pull/23) | Add Ryo Kusnadi to CONTRIBUTORS.md | 2026-11-30 |
+| 14 | [b4](https://github.com/DanielLavrushin/b4) | [#727](https://github.com/DanielLavrushin/b4/pull/727) | fix(detector): name the provider of the most specific prefix in a Cymru answer | 2026-11-30 |
+| 15 | [comin](https://github.com/nlewo/comin) | [#247](https://github.com/nlewo/comin/pull/247) | desktop: notify when a reboot is pending at connection | 2026-11-30 |
+| 16 | [tngf](https://github.com/free5gc/tngf) | [#50](https://github.com/free5gc/tngf/pull/50) | fix: delete RADIUS session from the pool when a UE is removed | 2026-11-30 |
+| 17 | [dagu](https://github.com/dagucloud/dagu) | [#4336](https://github.com/dagucloud/dagu/pull/4336) | Add a JUnit XML report to dagu test | 2026-11-28 |
+| 18 | [opennhp](https://github.com/OpenNHP/opennhp) | [#1906](https://github.com/OpenNHP/opennhp/pull/1906) | fix(ac): refuse to start when the initial etcd config has no valid server peers | 2026-11-28 |
+| 19 | [b4](https://github.com/DanielLavrushin/b4) | [#714](https://github.com/DanielLavrushin/b4/pull/714) | docs(sets): MCP, Discovery, AI topic and log texts say the most specific match wins | 2026-11-28 |
+| 20 | [sablier](https://github.com/sablierapp/sablier) | [#1336](https://github.com/sablierapp/sablier/pull/1336) | fix(sablier): keep reading group events while a reconciliation runs | 2026-11-28 |
+| 21 | [sablier](https://github.com/sablierapp/sablier) | [#1310](https://github.com/sablierapp/sablier/pull/1310) | fix(nomad): scale the task groups of one job one at a time | 2026-11-28 |
+| 22 | [go2rtc](https://github.com/AlexxIT/go2rtc) | [#2672](https://github.com/AlexxIT/go2rtc/pull/2672) | xiaomi/legacy: fix Aqara G2 H264 probe panic and camera without audio | 2026-11-27 |
+| 23 | [erigon](https://github.com/erigontech/erigon) | [#26645](https://github.com/erigontech/erigon/pull/26645) | rpc/jsonrpc: let eth_simulateV1 calls with gasPrice run after London | 2026-11-23 |
+| 24 | [dagu](https://github.com/dagucloud/dagu) | [#4001](https://github.com/dagucloud/dagu/pull/4001) | Log failed wait.http polls to step stderr | 2026-11-22 |
+| 25 | [comin](https://github.com/nlewo/comin) | [#233](https://github.com/nlewo/comin/pull/233) | desktop: set the notification application name from --title | 2026-11-21 |
+| 26 | [dagu](https://github.com/dagucloud/dagu) | [#3970](https://github.com/dagucloud/dagu/pull/3970) | Use Status.IsTerminal for every terminal run check | 2026-11-19 |
+| 27 | [tsidp](https://github.com/tailscale/tsidp) | [#212](https://github.com/tailscale/tsidp/pull/212) | tsidp-server: add -login-server for custom control servers | 2026-11-18 |
+| 28 | [WeKnora](https://github.com/Tencent/WeKnora) | [#5377](https://github.com/Tencent/WeKnora/pull/5377) | fix(knowledge): check parser engine before reparse deletes existing content | 2026-11-16 |
+| 29 | [dagu](https://github.com/dagucloud/dagu) | [#3795](https://github.com/dagucloud/dagu/pull/3795) | Fail a retried step that reads an output stored masked | 2026-11-15 |
+| 30 | [erigon](https://github.com/erigontech/erigon) | [#26225](https://github.com/erigontech/erigon/pull/26225) | tracers: show why a JS tracer was rejected instead of a bare "tracer not found" | 2026-11-14 |
+| 31 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1650](https://github.com/containers/kubernetes-mcp-server/pull/1650) | feat(config): enable target compatibility tool filters by default | 2026-11-13 |
+| 32 | [erigon](https://github.com/erigontech/erigon) | [#26066](https://github.com/erigontech/erigon/pull/26066) | tracers/js: return an error for a null or throwing JS tracer instead of panicking | 2026-11-12 |
+| 33 | [dagu](https://github.com/dagucloud/dagu) | [#3676](https://github.com/dagucloud/dagu/pull/3676) | Return run outputs in MCP run reads and wait results | 2026-11-12 |
+| 34 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | [#2105](https://github.com/0xJacky/nginx-ui/pull/2105) | fix(backup): allow saving auto backup tasks that keep a name from before v2.4.3 | 2026-11-11 |
+| 35 | [steampipe](https://github.com/turbot/steampipe) | [#5092](https://github.com/turbot/steampipe/pull/5092) | Fix plugin manager panic when connection config changes while a plugin is starting | 2026-11-11 |
+| 36 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10605](https://github.com/treeverse/lakeFS/pull/10605) | Fix lakectl fs rm -r deleting siblings that share the path prefix | 2026-11-10 |
+| 37 | [erigon](https://github.com/erigontech/erigon) | [#25937](https://github.com/erigontech/erigon/pull/25937) | docs/site: debug_getModifiedAccountsBy* return null for an empty range | 2026-11-09 |
+| 38 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10590](https://github.com/treeverse/lakeFS/pull/10590) | Fix prepare GC commits crash when fetching a parent commit fails | 2026-11-08 |
+| 39 | [dockerfmt](https://github.com/reteps/dockerfmt) | [#75](https://github.com/reteps/dockerfmt/pull/75) | fix(format): escape quotes and backslashes when converting MAINTAINER to LABEL | 2026-11-07 |
+| 40 | [dockerfmt](https://github.com/reteps/dockerfmt) | [#74](https://github.com/reteps/dockerfmt/pull/74) | fix(env): quote legacy ENV values that contain spaces | 2026-11-07 |
+| 41 | [cc-connect](https://github.com/chenhg5/cc-connect) | [#2192](https://github.com/chenhg5/cc-connect/pull/2192) | fix(claudecode): read session transcript lines over 256KB in /list and /history | 2026-11-07 |
+| 42 | [adk-go](https://github.com/google/adk-go) | [#2115](https://github.com/google/adk-go/pull/2115) | fix(mcptoolset): let a CommandTransport reconnect | 2026-11-07 |
+| 43 | [crowdsec-bouncer-traefik-plugin](https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin) | [#422](https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin/pull/422) | 🐛 return 429 instead of 403 for AppSec RateLimit() blocks | 2026-11-06 |
+| 44 | [sipexer](https://github.com/miconda/sipexer) | [#64](https://github.com/miconda/sipexer/pull/64) | sipexer.go: follow RFC 3261 retransmission timers over udp | 2026-11-06 |
+| 45 | [vacuum](https://github.com/daveshanley/vacuum) | [#1040](https://github.com/daveshanley/vacuum/pull/1040) | fix: let a severity shorthand enable a rule turned off by extends | 2026-11-06 |
+| 46 | [aws-sso-cli](https://github.com/synfinatic/aws-sso-cli) | [#1513](https://github.com/synfinatic/aws-sso-cli/pull/1513) | Fix device_code login getting no refresh token (sessions end after 8 hours) | 2026-11-06 |
+| 47 | [oxynote](https://github.com/oxynote/oxynote) | [#306](https://github.com/oxynote/oxynote/pull/306) | fix(core): forward the client address and keep 429 from get-session distinct from 401 | 2026-11-06 |
+| 48 | [oxynote](https://github.com/oxynote/oxynote) | [#303](https://github.com/oxynote/oxynote/pull/303) | fix(core): validate document name and icon on create and in MCP tools | 2026-11-06 |
+| 49 | [bindery](https://github.com/vavallee/bindery) | [#3605](https://github.com/vavallee/bindery/pull/3605) | fix(api): look up authors with the library list scope in Add Book and Add Author | 2026-11-06 |
+| 50 | [goclaw](https://github.com/nextlevelbuilder/goclaw) | [#1650](https://github.com/nextlevelbuilder/goclaw/pull/1650) | fix(tools): pass agent context window and max_tokens to media tools via the claude_cli bridge and /v1/tools/invoke (#1649) | 2026-11-06 |
+| 51 | [bindery](https://github.com/vavallee/bindery) | [#3604](https://github.com/vavallee/bindery/pull/3604) | fix(scheduler): refresh nightly recommendations for every account (#3566) | 2026-11-06 |
+| 52 | [semantix](https://github.com/Gnosil/semantix) | [#555](https://github.com/Gnosil/semantix/pull/555) | fix(usage): stop charging L3 reuse cache-hit tokens as paid cost (Issue #548) | 2026-11-05 |
+| 53 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1104](https://github.com/Starosdev/scrutiny/pull/1104) | refactor(reports): use AttributeEvaluatedValue for ATA alert values | 2026-11-05 |
+| 54 | [comin](https://github.com/nlewo/comin) | [#225](https://github.com/nlewo/comin/pull/225) | repository: fix the testing branch error message | 2026-11-05 |
+| 55 | [kine](https://github.com/k3s-io/kine) | [#822](https://github.com/k3s-io/kine/pull/822) | Fix watch forwarder goroutine leak when consumer stops reading | 2026-11-05 |
+| 56 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10592](https://github.com/treeverse/lakeFS/pull/10592) | Fix cherry-pick changing the source commit's metadata | 2026-11-05 |
+| 57 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1611](https://github.com/containers/kubernetes-mcp-server/pull/1611) | docs(config): explain which values belong in Secrets, not ConfigMaps | 2026-11-05 |
+| 58 | [cozy-stack](https://github.com/linagora/cozy-stack) | [#5172](https://github.com/linagora/cozy-stack/pull/5172) | fix(csp): Match the directive name only at the start of a directive in AppendCSPRule | 2026-11-04 |
+| 59 | [replication-manager](https://github.com/signal18/replication-manager) | [#2311](https://github.com/signal18/replication-manager/pull/2311) | fix(crypto): Decrypt returns an error for a hash_ value that is not a ciphertext (#2308) | 2026-11-04 |
+| 60 | [opencloud](https://github.com/opencloud-eu/opencloud) | [#3894](https://github.com/opencloud-eu/opencloud/pull/3894) | fix(proxy): answer 403 instead of 500 when the role claim is missing | 2026-11-04 |
+| 61 | [devlake](https://github.com/apache/devlake) | [#9324](https://github.com/apache/devlake/pull/9324) | fix(jira): send startAt and maxResults when collecting worklogs | 2026-11-04 |
+| 62 | [replication-manager](https://github.com/signal18/replication-manager) | [#2302](https://github.com/signal18/replication-manager/pull/2302) | fix(cluster): CheckPrivileges looks up the replication user for ERR00007 (#2245) | 2026-11-04 |
+| 63 | [dagu](https://github.com/dagucloud/dagu) | [#3503](https://github.com/dagucloud/dagu/pull/3503) | Pin a mail server certificate by SHA-256 with tls_cert_sha256 | 2026-11-04 |
+| 64 | [replication-manager](https://github.com/signal18/replication-manager) | [#2301](https://github.com/signal18/replication-manager/pull/2301) | Logical reseed, mydumper and flashback dumps stay local when listed in scheduler-jobs-exec-remote (#2116) | 2026-11-04 |
+| 65 | [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) | [#2160](https://github.com/kubernetes-sigs/agent-sandbox/pull/2160) | examples: remove the default HF token from the JupyterLab example | 2026-11-04 |
+| 66 | [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | [#2719](https://github.com/trpc-group/trpc-agent-go/pull/2719) | examples/skill: pin openai-whisper in the whisper skill install command | 2026-11-04 |
+| 67 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1086](https://github.com/Starosdev/scrutiny/pull/1086) | fix(notify): compare evaluated value for repeat-only-on-change notifications | 2026-11-04 |
+| 68 | [scrutiny](https://github.com/Starosdev/scrutiny) | [#1085](https://github.com/Starosdev/scrutiny/pull/1085) | fix(reports): show attribute name, value and threshold in alert lines | 2026-11-04 |
+| 69 | [sablier](https://github.com/sablierapp/sablier) | [#1277](https://github.com/sablierapp/sablier/pull/1277) | fix(api): stop listing registered groups in the group-not-found response | 2026-11-04 |
+| 70 | [ongrid](https://github.com/ongridio/ongrid) | [#574](https://github.com/ongridio/ongrid/pull/574) | fix(setting): keep whitespace in Loki/Tempo basic-auth passwords end to end | 2026-11-04 |
+| 71 | [oxynote](https://github.com/oxynote/oxynote) | [#288](https://github.com/oxynote/oxynote/pull/288) | fix(core): answer 401 when a Slack request signature is missing, wrong or expired | 2026-11-03 |
+| 72 | [oxynote](https://github.com/oxynote/oxynote) | [#287](https://github.com/oxynote/oxynote/pull/287) | fix(core): trim variable and group names and limit their length | 2026-11-03 |
+| 73 | [cozy-stack](https://github.com/linagora/cozy-stack) | [#5152](https://github.com/linagora/cozy-stack/pull/5152) | fix(note): return an error for table markers outside a table | 2026-11-03 |
+| 74 | [ongrid](https://github.com/ongridio/ongrid) | [#573](https://github.com/ongridio/ongrid/pull/573) | fix(aiops): cut query_knowledge previews on a rune boundary | 2026-11-03 |
+| 75 | [cozy-stack](https://github.com/linagora/cozy-stack) | [#5143](https://github.com/linagora/cozy-stack/pull/5143) | fix(jsonapi): Reject non-positive page[limit] | 2026-11-02 |
+| 76 | [dagu](https://github.com/dagucloud/dagu) | [#3480](https://github.com/dagucloud/dagu/pull/3480) | fix(browser): tell unlabeled table inputs apart by column header | 2026-11-02 |
+| 77 | [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) | [#2272](https://github.com/flipped-aurora/gin-vue-admin/pull/2272) | fix(web): 通过 packageManager 固定 pnpm 版本，修复 Docker 构建失败 | 2026-10-28 |
+| 78 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1511](https://github.com/containers/kubernetes-mcp-server/pull/1511) | test: move unique tool and prompt tests to pkg/mcp | 2026-10-26 |
+| 79 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1502](https://github.com/containers/kubernetes-mcp-server/pull/1502) | Added a metric that tracks in-flight MCP requests | 2026-10-26 |
+| 80 | [stackql](https://github.com/stackql/stackql) | [#870](https://github.com/stackql/stackql/pull/870) | intrinsic: keep iac state directories under an operator root | 2026-10-24 |
+| 81 | [ongrid](https://github.com/ongridio/ongrid) | [#536](https://github.com/ongridio/ongrid/pull/536) | fix(frontierbound): fail closed when an edge has no transport binding | 2026-10-22 |
+| 82 | [dagu](https://github.com/dagucloud/dagu) | [#3255](https://github.com/dagucloud/dagu/pull/3255) | Allow while and until repeat without a condition | 2026-10-21 |
+| 83 | [zeroid](https://github.com/highflame-ai/zeroid) | [#450](https://github.com/highflame-ai/zeroid/pull/450) | fix: scope OAuth client admin routes to the caller's tenant | 2026-10-21 |
+| 84 | [dagu](https://github.com/dagucloud/dagu) | [#3230](https://github.com/dagucloud/dagu/pull/3230) | fix: keep npm and npx shims working for symlinked tool binaries | 2026-10-18 |
+| 85 | [ongrid](https://github.com/ongridio/ongrid) | [#525](https://github.com/ongridio/ongrid/pull/525) | fix(aiops): stop hardcoding a 15s tool timeout | 2026-10-17 |
+| 86 | [ongrid](https://github.com/ongridio/ongrid) | [#524](https://github.com/ongridio/ongrid/pull/524) | fix(aiops): make a zero tool timeout mean no deadline | 2026-10-17 |
+| 87 | [dagu](https://github.com/dagucloud/dagu) | [#3219](https://github.com/dagucloud/dagu/pull/3219) | Draw Activity runs as duration bars | 2026-10-17 |
+| 88 | [nginx-ui](https://github.com/0xJacky/nginx-ui) | [#2025](https://github.com/0xJacky/nginx-ui/pull/2025) | fix(site): keep extra locations when staging a pending TLS server | 2026-10-17 |
+| 89 | [dagu](https://github.com/dagucloud/dagu) | [#3185](https://github.com/dagucloud/dagu/pull/3185) | Fixed the dirlock so only one contender can take over a stale lock | 2026-10-16 |
+| 90 | [orloj](https://github.com/OrlojHQ/orloj) | [#179](https://github.com/OrlojHQ/orloj/pull/179) | Added a built-in durable Postgres audit sink | 2026-10-16 |
+| 91 | [stackql](https://github.com/stackql/stackql) | [#847](https://github.com/stackql/stackql/pull/847) | Added unit tests for the `sqlrewrite` package | 2026-10-15 |
 
 </details>
 
 <details>
-<summary><b>Opened PRs (Last 1 Year)</b> (24)</summary>
+<summary><b>Opened PRs (Last 1 Year)</b> (23)</summary>
 
 | No | Project | My Opened PR | Description | Last Update |
 |---|---|---|---|---|
-| 1 | [opencloud](https://github.com/opencloud-eu/opencloud) | [#4165](https://github.com/opencloud-eu/opencloud/pull/4165) | fix(postprocessing): keep events unacked when reading the upload from the store fails | 2026-12-05 |
-| 2 | [dagu](https://github.com/dagucloud/dagu) | [#4622](https://github.com/dagucloud/dagu/pull/4622) | Leave the status file alone when a status swap writes nothing | 2026-12-04 |
+| 1 | [opencloud](https://github.com/opencloud-eu/opencloud) | [#4245](https://github.com/opencloud-eu/opencloud/pull/4245) | fix(search): start without a reachable tika | 2026-12-05 |
+| 2 | [opencloud](https://github.com/opencloud-eu/opencloud) | [#4165](https://github.com/opencloud-eu/opencloud/pull/4165) | fix(postprocessing): keep events unacked when reading the upload from the store fails | 2026-12-05 |
 | 3 | [cc-connect](https://github.com/chenhg5/cc-connect) | [#2483](https://github.com/chenhg5/cc-connect/pull/2483) | fix(core): run skills and custom commands in the chat's active session | 2026-12-04 |
 | 4 | [erigon](https://github.com/erigontech/erigon) | [#27144](https://github.com/erigontech/erigon/pull/27144) | cl/phase1/stages: wait before retrying a failed finalized-state save at startup | 2026-12-04 |
 | 5 | [erigon](https://github.com/erigontech/erigon) | [#26991](https://github.com/erigontech/erigon/pull/26991) | cl/phase1/stages, cl/antiquary: mark the antiquary backfilled on a genesis start | 2026-12-04 |
-| 6 | [dagu](https://github.com/dagucloud/dagu) | [#4579](https://github.com/dagucloud/dagu/pull/4579) | Let fileutil retry the proc heartbeat write on Windows | 2026-12-03 |
-| 7 | [comin](https://github.com/nlewo/comin) | [#246](https://github.com/nlewo/comin/pull/246) | broker: log only the last state of a progress line | 2026-12-03 |
-| 8 | [aws-sso-cli](https://github.com/synfinatic/aws-sso-cli) | [#1527](https://github.com/synfinatic/aws-sso-cli/pull/1527) | Fix console ignoring explicit --account and --role when AWS_SSO_ROLE_ARN is set | 2026-12-03 |
-| 9 | [gofr](https://github.com/gofr-dev/gofr) | [#4680](https://github.com/gofr-dev/gofr/pull/4680) | fix(auth): drop empty API keys so an empty x-api-key is rejected over gRPC | 2026-12-02 |
-| 10 | [tsidp](https://github.com/tailscale/tsidp) | [#220](https://github.com/tailscale/tsidp/pull/220) | docs: add Grafana configuration guide | 2026-12-02 |
-| 11 | [flyctl](https://github.com/superfly/flyctl) | [#5650](https://github.com/superfly/flyctl/pull/5650) | Record the app that fly volumes commands look up from a volume ID | 2026-12-01 |
-| 12 | [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | [#2823](https://github.com/trpc-group/trpc-agent-go/pull/2823) | {internal/flow, internal/state/steer}: consume follow-ups queued during the final model call | 2026-12-01 |
-| 13 | [claudie](https://github.com/berops/claudie) | [#2290](https://github.com/berops/claudie/pull/2290) | fix: remove etcd members by peer URL as well as by name | 2026-11-30 |
-| 14 | [devbox](https://github.com/jetify-com/devbox) | [#3154](https://github.com/jetify-com/devbox/pull/3154) | Fix panic when devbox.lock contains null values | 2026-11-30 |
-| 15 | [hanko](https://github.com/teamhanko/hanko) | [#3178](https://github.com/teamhanko/hanko/pull/3178) | fix(flow_api): skip security notification for users without an email | 2026-11-28 |
-| 16 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10626](https://github.com/treeverse/lakeFS/pull/10626) | Fix diff with a delimiter skipping paths that start with the previous page's last path | 2026-11-28 |
-| 17 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10625](https://github.com/treeverse/lakeFS/pull/10625) | Fix pre-cherry-pick run never getting the commit ID | 2026-11-28 |
-| 18 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1726](https://github.com/containers/kubernetes-mcp-server/pull/1726) | docs(helm): use the new nginx-ingress chart path in the helm_install example | 2026-11-28 |
-| 19 | [semaphore](https://github.com/semaphoreui/semaphore) | [#4425](https://github.com/semaphoreui/semaphore/pull/4425) | fix(ssh): honor dirs.ssh_agent_sockets for SSH agent sockets | 2026-11-28 |
-| 20 | [woodpecker](https://github.com/woodpecker-ci/woodpecker) | [#7535](https://github.com/woodpecker-ci/woodpecker/pull/7535) | Fix docker detached service reported as failed when teardown removes it before wait (incl. Podman 404) | 2026-11-28 |
-| 21 | [opencloud](https://github.com/opencloud-eu/opencloud) | [#3933](https://github.com/opencloud-eu/opencloud/pull/3933) | fix(collaboration): reuse one HTTP client for the WOPI discovery fetch | 2026-11-28 |
-| 22 | [cc-connect](https://github.com/chenhg5/cc-connect) | [#2217](https://github.com/chenhg5/cc-connect/pull/2217) | fix(weixin): strip Markdown and keep line breaks in replies | 2026-11-28 |
-| 23 | [copy](https://github.com/otiai10/copy) | [#185](https://github.com/otiai10/copy/pull/185) | fix: refuse to copy a file onto itself instead of truncating it | 2026-11-28 |
-| 24 | [pulumi](https://github.com/pulumi/pulumi) | [#25507](https://github.com/pulumi/pulumi/pull/25507) | Return an error instead of panicking for a parented custom resource with an invalid type token | 2026-11-28 |
+| 6 | [comin](https://github.com/nlewo/comin) | [#246](https://github.com/nlewo/comin/pull/246) | broker: log only the last state of a progress line | 2026-12-03 |
+| 7 | [aws-sso-cli](https://github.com/synfinatic/aws-sso-cli) | [#1527](https://github.com/synfinatic/aws-sso-cli/pull/1527) | Fix console ignoring explicit --account and --role when AWS_SSO_ROLE_ARN is set | 2026-12-03 |
+| 8 | [gofr](https://github.com/gofr-dev/gofr) | [#4680](https://github.com/gofr-dev/gofr/pull/4680) | fix(auth): drop empty API keys so an empty x-api-key is rejected over gRPC | 2026-12-02 |
+| 9 | [tsidp](https://github.com/tailscale/tsidp) | [#220](https://github.com/tailscale/tsidp/pull/220) | docs: add Grafana configuration guide | 2026-12-02 |
+| 10 | [flyctl](https://github.com/superfly/flyctl) | [#5650](https://github.com/superfly/flyctl/pull/5650) | Record the app that fly volumes commands look up from a volume ID | 2026-12-01 |
+| 11 | [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | [#2823](https://github.com/trpc-group/trpc-agent-go/pull/2823) | {internal/flow, internal/state/steer}: consume follow-ups queued during the final model call | 2026-12-01 |
+| 12 | [claudie](https://github.com/berops/claudie) | [#2290](https://github.com/berops/claudie/pull/2290) | fix: remove etcd members by peer URL as well as by name | 2026-11-30 |
+| 13 | [devbox](https://github.com/jetify-com/devbox) | [#3154](https://github.com/jetify-com/devbox/pull/3154) | Fix panic when devbox.lock contains null values | 2026-11-30 |
+| 14 | [hanko](https://github.com/teamhanko/hanko) | [#3178](https://github.com/teamhanko/hanko/pull/3178) | fix(flow_api): skip security notification for users without an email | 2026-11-28 |
+| 15 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10626](https://github.com/treeverse/lakeFS/pull/10626) | Fix diff with a delimiter skipping paths that start with the previous page's last path | 2026-11-28 |
+| 16 | [lakeFS](https://github.com/treeverse/lakeFS) | [#10625](https://github.com/treeverse/lakeFS/pull/10625) | Fix pre-cherry-pick run never getting the commit ID | 2026-11-28 |
+| 17 | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | [#1726](https://github.com/containers/kubernetes-mcp-server/pull/1726) | docs(helm): use the new nginx-ingress chart path in the helm_install example | 2026-11-28 |
+| 18 | [semaphore](https://github.com/semaphoreui/semaphore) | [#4425](https://github.com/semaphoreui/semaphore/pull/4425) | fix(ssh): honor dirs.ssh_agent_sockets for SSH agent sockets | 2026-11-28 |
+| 19 | [woodpecker](https://github.com/woodpecker-ci/woodpecker) | [#7535](https://github.com/woodpecker-ci/woodpecker/pull/7535) | Fix docker detached service reported as failed when teardown removes it before wait (incl. Podman 404) | 2026-11-28 |
+| 20 | [opencloud](https://github.com/opencloud-eu/opencloud) | [#3933](https://github.com/opencloud-eu/opencloud/pull/3933) | fix(collaboration): reuse one HTTP client for the WOPI discovery fetch | 2026-11-28 |
+| 21 | [cc-connect](https://github.com/chenhg5/cc-connect) | [#2217](https://github.com/chenhg5/cc-connect/pull/2217) | fix(weixin): strip Markdown and keep line breaks in replies | 2026-11-28 |
+| 22 | [copy](https://github.com/otiai10/copy) | [#185](https://github.com/otiai10/copy/pull/185) | fix: refuse to copy a file onto itself instead of truncating it | 2026-11-28 |
+| 23 | [pulumi](https://github.com/pulumi/pulumi) | [#25507](https://github.com/pulumi/pulumi/pull/25507) | Return an error instead of panicking for a parented custom resource with an invalid type token | 2026-11-28 |
 
 </details>
 
