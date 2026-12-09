@@ -1,33 +1,53 @@
 #!/usr/bin/env node
-// Regenerates the "Open Source Contribution" table in README.md from real
-// pull requests (merged or still open), instead of a hand-maintained list
-// of repos.
+// Regenerates the open-source contribution log from real pull requests
+// (merged or still open), instead of a hand-maintained list of repos.
+//
+// The full tables go to CONTRIBUTIONS.md. README.md only gets the one-line
+// summary between the OSS-SUMMARY markers, so a run cannot overwrite the
+// rest of the profile layout.
 
 import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 const USERNAME = "RyoKusnadi";
 const TOKEN = process.env.GITHUB_TOKEN;
 const README_PATH = new URL("../README.md", import.meta.url);
-const START_MARKER = "<!-- OSS-CONTRIBUTIONS:START -->";
-const END_MARKER = "<!-- OSS-CONTRIBUTIONS:END -->";
+const CONTRIBUTIONS_PATH = new URL("../CONTRIBUTIONS.md", import.meta.url);
+const SUMMARY_START = "<!-- OSS-SUMMARY:START -->";
+const SUMMARY_END = "<!-- OSS-SUMMARY:END -->";
 
-if (!TOKEN) {
+const isDirectRun =
+  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isDirectRun && !TOKEN) {
   console.error("GITHUB_TOKEN env var is required");
   process.exit(1);
 }
 
-async function ghApi(path) {
-  const res = await fetch(`https://api.github.com${path}`, {
-    headers: {
-      Authorization: `Bearer ${TOKEN}`,
-      Accept: "application/vnd.github+json",
-      "X-GitHub-Api-Version": "2022-11-28",
-    },
-  });
-  if (!res.ok) {
-    throw new Error(`GitHub API ${path} failed: ${res.status} ${await res.text()}`);
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+async function ghApi(apiPath) {
+  const headers = {
+    Authorization: `Bearer ${TOKEN}`,
+    Accept: "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(`https://api.github.com${apiPath}`, { headers });
+    if (res.ok) return res.json();
+    const body = await res.text();
+    const rateLimited = res.status === 429 || /rate limit/i.test(body);
+    if (!rateLimited || attempt >= 5) {
+      throw new Error(`GitHub API ${apiPath} failed: ${res.status} ${body}`);
+    }
+    const retryAfter = Number(res.headers.get("retry-after"));
+    const waitMs = Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : attempt * 20000;
+    console.error(`GitHub API ${res.status} on ${apiPath}, retrying in ${Math.round(waitMs / 1000)}s (attempt ${attempt})`);
+    await sleep(waitMs);
   }
-  return res.json();
 }
 
 async function searchPRs(state) {
@@ -41,6 +61,7 @@ async function searchPRs(state) {
     items.push(...data.items);
     if (data.items.length < 100) break;
     page += 1;
+    await sleep(2000);
   }
   return items;
 }
@@ -58,13 +79,16 @@ const DESCRIPTIONS = {
   "daixiang0/gci#178": "Added an alias import section",
 };
 
-async function findContributedPRs() {
+export async function findContributedPRs() {
   // "merged" + "open" covers real/active contributions; closed-and-unmerged
   // (rejected/abandoned) PRs are intentionally left out.
   const [merged, open] = await Promise.all([searchPRs("merged"), searchPRs("open")]);
 
   const prs = [];
-  for (const [items, isMerged] of [[merged, true], [open, false]]) {
+  for (const [items, isMerged] of [
+    [merged, true],
+    [open, false],
+  ]) {
     for (const item of items) {
       const repo = item.repository_url.replace("https://api.github.com/repos/", "");
       if (repo.startsWith(`${USERNAME}/`)) continue;
@@ -79,7 +103,12 @@ async function findContributedPRs() {
       });
     }
   }
-  return prs.sort((a, b) => b.date.localeCompare(a.date));
+  return sortPrs(prs);
+}
+
+// Date descending. Repo and number keep same-day rows from swapping between runs.
+export function sortPrs(prs) {
+  return [...prs].sort((a, b) => b.date.localeCompare(a.date) || a.repo.localeCompare(b.repo) || b.number - a.number);
 }
 
 function renderTable(prLabel, prs) {
@@ -92,20 +121,20 @@ function renderTable(prLabel, prs) {
 ${rows.join("\n")}`;
 }
 
-// Hand-picked merged PRs shown as cards at the top ("owner/repo#number").
+// Hand-picked merged PRs shown above the full log ("owner/repo#number").
 const FEATURED_PRS = [
   "treeverse/lakeFS#10590",
   "google/adk-go#2115",
   "k3s-io/kine#822",
   "dagucloud/dagu#3503",
 ];
-const FEATURED_START = "<!-- OSS-FEATURED:START -->";
-const FEATURED_END = "<!-- OSS-FEATURED:END -->";
 
 function replaceBetween(text, startMarker, endMarker, body) {
   const start = text.indexOf(startMarker);
   const end = text.indexOf(endMarker);
-  if (start === -1 || end === -1) throw new Error(`Markers ${startMarker} not found in README.md`);
+  if (start === -1 || end === -1 || end < start) {
+    throw new Error(`Markers ${startMarker} not found in README.md`);
+  }
   return `${text.slice(0, start + startMarker.length)}\n${body}\n${text.slice(end)}`;
 }
 
@@ -126,18 +155,31 @@ ${pr.description.replaceAll("<", "&lt;")}<br>
   return `<table>\n${rows.join("\n")}\n</table>`;
 }
 
-async function main() {
-  const prs = await findContributedPRs();
-
-  const cutoff = new Date();
+export function partition(prs, now = new Date()) {
+  const cutoff = new Date(now);
   cutoff.setFullYear(cutoff.getFullYear() - 1);
   const cutoffDate = cutoff.toISOString().slice(0, 10);
+  const ordered = sortPrs(prs);
 
-  const recentMerged = prs.filter((p) => p.merged && p.date >= cutoffDate);
-  const opened = prs.filter((p) => !p.merged);
-  const old = prs.filter((p) => p.merged && p.date < cutoffDate);
+  const recentMerged = ordered.filter((p) => p.merged && p.date >= cutoffDate);
+  const opened = ordered.filter((p) => !p.merged);
+  const old = ordered.filter((p) => p.merged && p.date < cutoffDate);
+  const projectCount = new Set(recentMerged.map((p) => p.repo)).size;
+  return { recentMerged, opened, old, projectCount, cutoffDate };
+}
 
-  // Long lists are collapsed into <details> so the README stays scannable.
+export function renderSummary(mergedCount, projectCount) {
+  const prWord = mergedCount === 1 ? "pull request" : "pull requests";
+  const projectWord = projectCount === 1 ? "project" : "projects";
+  return `**${mergedCount}** merged ${prWord} across **${projectCount}** ${projectWord} in the last year.`;
+}
+
+export function applyReadmeSummary(readme, mergedCount, projectCount) {
+  return replaceBetween(readme, SUMMARY_START, SUMMARY_END, renderSummary(mergedCount, projectCount));
+}
+
+function renderSections(recentMerged, opened, old) {
+  // Long lists are collapsed into <details> so the file stays scannable.
   const sections = [
     ["Merged PRs (Last 1 Year)", "My Merged PR", recentMerged, true],
     ["Opened PRs (Last 1 Year)", "My Opened PR", opened, true],
@@ -150,25 +192,50 @@ async function main() {
         : `<h4 align="center">${title}</h4>\n\n${renderTable(label, list)}`,
     );
 
-  const table = sections.length
+  return sections.length
     ? sections.join("\n\n")
     : `<p align="center"><sub>No pull requests to external repositories yet.</sub></p>`;
-
-  const readme = fs.readFileSync(README_PATH, "utf8");
-  const withTables = replaceBetween(readme, START_MARKER, END_MARKER, table);
-  const updated = replaceBetween(withTables, FEATURED_START, FEATURED_END, renderFeatured(prs));
-
-  // Keep the merged-PR count in the intro in sync with the table.
-  const withCount = updated.replace(
-    /(<!-- OSS-MERGED-COUNT -->)\d*(<!-- \/OSS-MERGED-COUNT -->)/,
-    `$1${recentMerged.length}$2`,
-  );
-
-  fs.writeFileSync(README_PATH, withCount);
-  console.log(`Wrote ${prs.length} pull requests into the contributions tables.`);
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+export function buildContributionsDocument(prs, now = new Date()) {
+  const { recentMerged, opened, old } = partition(prs, now);
+  const featured = renderFeatured(prs);
+  const featuredBlock = featured ? `## Selected pull requests\n\n${featured}\n\n` : "";
+  const tables = renderSections(recentMerged, opened, old);
+
+  return `# Open source contributions
+
+Pull requests opened by [Ryo Kusnadi](https://github.com/${USERNAME}) in other people's repositories. The profile [README](./README.md) keeps a one-line count of merged pull requests from the last year. This file is regenerated by \`scripts/generate-contributions.mjs\`.
+
+${featuredBlock}## All contributions
+
+${tables}
+
+[Back to the profile](./README.md)
+`;
+}
+
+async function main() {
+  const readme = fs.readFileSync(README_PATH, "utf8");
+  if (!readme.includes(SUMMARY_START) || !readme.includes(SUMMARY_END)) {
+    throw new Error("OSS-SUMMARY markers not found in README.md");
+  }
+
+  const prs = await findContributedPRs();
+  const { recentMerged, projectCount } = partition(prs);
+  const contributions = buildContributionsDocument(prs);
+  const updatedReadme = applyReadmeSummary(readme, recentMerged.length, projectCount);
+
+  fs.writeFileSync(CONTRIBUTIONS_PATH, contributions);
+  fs.writeFileSync(README_PATH, updatedReadme);
+  console.log(
+    `Wrote ${prs.length} pull requests (${recentMerged.length} merged across ${projectCount} projects in the last year).`,
+  );
+}
+
+if (isDirectRun) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

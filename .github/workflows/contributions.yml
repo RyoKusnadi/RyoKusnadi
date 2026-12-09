@@ -30,7 +30,9 @@ jobs:
             git fetch --depth=1 origin master
             git reset --hard FETCH_HEAD
             node scripts/generate-contributions.mjs
-            git add README.md
+            # Full PR log is CONTRIBUTIONS.md. README.md only changes inside
+            # the OSS-SUMMARY markers.
+            git add README.md CONTRIBUTIONS.md
             if git diff --staged --quiet; then echo "No changes"; exit 0; fi
             git commit -m "Update open source contributions table [skip ci]"
             if git push origin HEAD:master; then exit 0; fi

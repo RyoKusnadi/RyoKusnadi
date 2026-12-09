@@ -87,8 +87,9 @@ const escHtml = (s) => s.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replac
 function renderCard(post) {
   const title = escHtml(post.title);
   const tags = post.tags.length ? `<br>\n<sub>${post.tags.map((t) => `<code>#${escHtml(t)}</code>`).join(" ")}</sub>` : "";
+  // width="100%" so the cover scales down on a phone instead of forcing 480px.
   const cover = post.cover
-    ? `<a href="${post.link}" title="${title}"><img src="${post.cover}" width="480" alt="${title}" /></a><br>\n`
+    ? `<a href="${post.link}" title="${title}"><img src="${post.cover}" width="100%" alt="${title}" /></a><br>\n`
     : "";
   return `<p align="center">
 ${cover}<a href="${post.link}"><b>${title}</b></a><br>
