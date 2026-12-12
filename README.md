@@ -207,8 +207,8 @@ Pin a mail server certificate by SHA-256 with tls_cert_sha256<br>
 
 | No | Project | My Opened PR | Description | Last Update |
 |---|---|---|---|---|
-| 1 | [erigon](https://github.com/erigontech/erigon) | [#27558](https://github.com/erigontech/erigon/pull/27558) | cl/phase1/stages: don't roll back fork choice or ban a peer when the finalized-state save fails | 2026-12-11 |
-| 2 | [cc-connect](https://github.com/chenhg5/cc-connect) | [#2217](https://github.com/chenhg5/cc-connect/pull/2217) | fix(weixin): strip Markdown and keep line breaks in replies | 2026-12-10 |
+| 1 | [cc-connect](https://github.com/chenhg5/cc-connect) | [#2217](https://github.com/chenhg5/cc-connect/pull/2217) | fix(weixin): strip Markdown and keep line breaks in replies | 2026-12-12 |
+| 2 | [erigon](https://github.com/erigontech/erigon) | [#27558](https://github.com/erigontech/erigon/pull/27558) | cl/phase1/stages: don't roll back fork choice or ban a peer when the finalized-state save fails | 2026-12-11 |
 | 3 | [immich-go](https://github.com/simulot/immich-go) | [#1534](https://github.com/simulot/immich-go/pull/1534) | fix(filetypes): accept .jfif files instead of skipping them as useless | 2026-12-09 |
 | 4 | [woodpecker](https://github.com/woodpecker-ci/woodpecker) | [#7715](https://github.com/woodpecker-ci/woodpecker/pull/7715) | Retry Kubernetes creates on resource quota conflicts | 2026-12-09 |
 | 5 | [devbox](https://github.com/jetify-com/devbox) | [#3154](https://github.com/jetify-com/devbox/pull/3154) | Fix panic when devbox.lock contains null values | 2026-12-09 |
