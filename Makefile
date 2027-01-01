@@ -1,4 +1,4 @@
-.PHONY: all contributions writings trophies connect-badges
+.PHONY: all contributions writings
 
 # Regenerate every README section.
 all: contributions writings
@@ -9,11 +9,3 @@ contributions:
 
 writings:
 	node scripts/generate-writings.mjs
-
-# Re-split trophy.svg (rendered by the Trophy workflow) into animated cards.
-trophies:
-	node scripts/enhance-trophies.mjs
-
-# Animated "Connect With Me" buttons; only needed when they change.
-connect-badges:
-	node scripts/generate-connect-badges.mjs
